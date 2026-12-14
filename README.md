@@ -4,10 +4,10 @@ Junior developer with a Computer Science background. I build web applications an
 
 ### Tech I've worked with
 
-**Languages:** JavaScript · Python · C# · Java · HTML/CSS · x86 Assembly
-**Back end:** Node.js · Express · MongoDB
-**Desktop:** Windows Forms (.NET) · Tkinter
-**Tools:** Git · GitHub · Visual Studio · VS Code
+- **Languages:** JavaScript · Python · C# · Java · HTML/CSS · x86 Assembly
+- **Back end:** Node.js · Express · MongoDB
+- **Desktop:** Windows Forms (.NET) · Tkinter
+- **Tools:** Git · GitHub · Visual Studio · VS Code
 
 ### Projects
 
