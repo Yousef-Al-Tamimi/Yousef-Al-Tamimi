@@ -1,6 +1,8 @@
 ## Hi, I'm Yousef Al-Tamimi 
 
-Junior developer with a Computer Science background. I build web applications and desktop tools, and I'm looking for my first role as a developer.
+Computer Science student at the **University of Petra** (Amman, Jordan), expected to graduate in **2027** with a GPA of **3.7**.
+
+I build web applications and desktop tools, and I'm looking for internship and junior developer opportunities.
 
 ### Tech I've worked with
 
