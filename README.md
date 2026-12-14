@@ -1,4 +1,4 @@
-## Hi, I'm Yousef Al-Tamimi 👋
+## Hi, I'm Yousef Al-Tamimi 
 
 Junior developer with a Computer Science background. I build web applications and desktop tools, and I'm looking for my first role as a developer.
 
